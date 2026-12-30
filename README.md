@@ -94,7 +94,7 @@ Worst scenario.
 
 - [Excel Source Dataset](01_Excel_Dataset/)
 - [Power BI Financial Model](02_PowerBI_Model/)
-- [Executive and Technical Reports](03_Management_Reports/)
+- [Executive and Technical Reports](3_Management_Reports/)
 - [Dashboard Screenshots](04_Dashboard_Screenshots/)
 
 ## How to Use This Project
